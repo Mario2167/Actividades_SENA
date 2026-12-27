@@ -1,0 +1,13 @@
+:root{--turquesa:#7fd4d0;--principal:#4fb8b3;--fondo:#eafaf9;--texto:#1f2d2c;--claro:#bfe9e6}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--texto);font-family:Arial,sans-serif}
+header{background:var(--principal);padding:22px 5%;color:#fff}header h1{margin:0 0 6px}header p{margin:0}
+.contenedor{width:min(1200px,94%);margin:30px auto;background:#fff;padding:24px;border-radius:10px}
+.barra{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:22px}
+label{display:block;font-weight:bold;margin:12px 0 6px}input{padding:10px;border:1px solid #9bbdbb;border-radius:5px;min-width:230px}
+button,.boton{display:inline-block;border:0;border-radius:5px;background:var(--principal);color:#fff;padding:10px 15px;text-decoration:none;cursor:pointer;font-size:14px}
+button:hover,.boton:hover{background:#319c97}.secundario{background:#6c8583}.tabla-contenedor{overflow-x:auto}
+table{width:100%;border-collapse:collapse}th,td{padding:11px;border-bottom:1px solid var(--claro);text-align:left}th{background:var(--claro)}
+.acciones{display:flex;gap:10px;align-items:center}.acciones form{margin:0}.acciones a{color:#187b77}
+.formulario{width:min(560px,94%);margin:30px auto;background:#fff;padding:25px;border-radius:10px}
+.formulario input{width:100%}.acciones-form{display:flex;gap:10px;margin-top:22px}.error{color:#a32020}.vacio{text-align:center;padding:25px}
+@media(max-width:600px){.contenedor,.formulario{padding:15px}.barra form{width:100%}.barra form input{width:100%}}
